@@ -1,22 +1,28 @@
 {
-  "fetched_at": "2026-10-10T05:35:03Z",
+  "fetched_at": "2026-12-26T13:09:43Z",
   "network": {
-    "ranges": 458986,
-    "networks": 79175,
-    "hosting_networks": 195,
-    "reused_from": "2026-10-10T05:35:03Z"
+    "ranges": 462759,
+    "networks": 79767,
+    "hosting_networks": 264
+  },
+  "netrisk": {
+    "weeks": [
+      "2026-05-18",
+      "2026-10-19"
+    ],
+    "networks": 79767
   },
   "breaches": {
-    "breaches": 1024,
-    "accounts": 16293152805,
+    "breaches": 1046,
+    "accounts": 16594302826,
     "how": [
       [
         "Hacked, method not disclosed",
-        767
+        780
       ],
       [
         "Ransomware / extortion",
-        74
+        80
       ],
       [
         "Left open online",
@@ -28,18 +34,18 @@
       ],
       [
         "Not disclosed",
-        33
+        34
       ],
       [
         "Through a supplier",
+        17
+      ],
+      [
+        "Info-stealer malware",
         16
       ],
       [
         "Scraped",
-        15
-      ],
-      [
-        "Info-stealer malware",
         15
       ],
       [
@@ -53,45 +59,45 @@
     ]
   },
   "flaws": {
-    "flaws": 1739,
-    "catalog_version": "2026.10.08",
-    "released": "2026-10-08T20:09:18.9833Z",
-    "epss_date": "2026-10-09",
-    "epss_scored": 1739,
+    "flaws": 1867,
+    "catalog_version": "2026.12.23",
+    "released": "2026-12-23T17:48:01.4745Z",
+    "epss_date": "2026-12-25",
+    "epss_scored": 1867,
     "epss_from_previous_snapshot": false,
     "reused_from": null
   },
   "threats": {
-    "malicious_ips": 8913,
-    "threatfox_iocs_48h": 7242,
-    "urlhaus_urls_30d": 32711,
-    "spamhaus_drop_ranges": 1684,
-    "spamhaus_asn_drop": 431
+    "malicious_ips": 9021,
+    "threatfox_iocs_48h": 7126,
+    "urlhaus_urls_30d": 33683,
+    "spamhaus_drop_ranges": 1769,
+    "spamhaus_asn_drop": 507
   },
-  "threats_fetched_at": "2026-10-10T05:35:03Z",
+  "threats_fetched_at": "2026-12-26T13:09:43Z",
   "cables": {
-    "cables": 733,
-    "landing_points": 1926,
-    "landings_without_country": 29
+    "cables": 735,
+    "landing_points": 1930,
+    "landings_without_country": 30
   },
   "states": {
     "states_provinces": 4596
   },
   "heat": {
-    "malware_located": 8913,
-    "malware_total": 8913,
+    "malware_located": 9021,
+    "malware_total": 9021,
     "dns_located": 62607,
     "dns_total": 62607,
-    "ipv4_located": 3500527776,
+    "ipv4_located": 3499736906,
     "ipv4_total": 3702258432
   },
   "countries": {
     "tor_in_snapshot": true,
-    "tor_exit_relays": 2708,
-    "tor_exit_ips": 1176,
+    "tor_exit_relays": 3028,
+    "tor_exit_ips": 1331,
     "dns_resolvers": 62530,
     "ooni_countries": 176,
-    "ooni_measurements": 51359858
+    "ooni_measurements": 51742661
   },
   "window_ooni": "last 30 days to fetch date",
   "feeds": [
@@ -102,7 +108,7 @@
       "url": "https://haveibeenpwned.com/api/v3/breaches",
       "cadence": "1d",
       "max_age": "7d",
-      "updated": "2026-10-10T05:35:03.140901+00:00",
+      "updated": "2026-12-25T13:52:24.642862+00:00",
       "optional": false,
       "available": true
     },
@@ -113,7 +119,7 @@
       "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "cadence": "1d",
       "max_age": "7d",
-      "updated": "2026-10-10T05:35:03.140901+00:00",
+      "updated": "2026-12-25T13:52:24.642862+00:00",
       "optional": false,
       "available": true
     },
@@ -124,7 +130,7 @@
       "url": "https://epss.empiricalsecurity.com/epss_scores-current.csv.gz",
       "cadence": "1d",
       "max_age": "3d",
-      "updated": "2026-10-10T05:34:34.123209+00:00",
+      "updated": "2026-12-25T13:52:24.642862+00:00",
       "optional": false,
       "available": true
     },
@@ -135,7 +141,7 @@
       "url": "https://iptoasn.com/data/ip2asn-v4.tsv.gz",
       "cadence": "1d",
       "max_age": "14d",
-      "updated": "2026-10-10T05:35:03Z",
+      "updated": "2026-12-25T13:52:24.642862+00:00",
       "optional": false,
       "available": true
     },
@@ -146,7 +152,7 @@
       "url": "https://public-dns.info/nameservers.csv",
       "cadence": "1d",
       "max_age": "14d",
-      "updated": "2026-10-10T05:35:03.140901+00:00",
+      "updated": "2026-11-14T22:27:42.183017+00:00",
       "optional": false,
       "available": true
     },
@@ -157,7 +163,7 @@
       "url": "https://api.ooni.io/api/v1/aggregation",
       "cadence": "1d",
       "max_age": "7d",
-      "updated": "2026-10-10T05:35:03.140901+00:00",
+      "updated": "2026-12-25T13:52:24.642862+00:00",
       "optional": false,
       "available": true
     },
@@ -168,7 +174,7 @@
       "url": "https://feodotracker.abuse.ch/downloads/ipblocklist.json",
       "cadence": "1d",
       "max_age": "3d",
-      "updated": "2026-10-10T05:35:03.140901+00:00",
+      "updated": "2026-12-25T13:52:24.642862+00:00",
       "optional": false,
       "available": true
     },
@@ -176,10 +182,10 @@
       "id": "urlhaus",
       "name": "abuse.ch URLhaus recent malware URLs",
       "licence": "CC0",
-      "url": "https://urlhaus.abuse.ch/downloads/csv_recent/",
+      "url": "https://urlhaus-api.abuse.ch/v2/files/exports/<key>/recent.csv",
       "cadence": "1d",
       "max_age": "3d",
-      "updated": "2026-10-10T05:35:03.140901+00:00",
+      "updated": "2026-10-21T04:52:21.939963+00:00",
       "optional": false,
       "available": true
     },
@@ -187,10 +193,21 @@
       "id": "threatfox",
       "name": "abuse.ch ThreatFox recent indicators",
       "licence": "CC0",
-      "url": "https://threatfox.abuse.ch/export/json/recent/",
+      "url": "https://threatfox-api.abuse.ch/v2/files/exports/<key>/recent.json",
       "cadence": "1d",
       "max_age": "3d",
-      "updated": "2026-10-10T05:35:03.140901+00:00",
+      "updated": "2026-10-21T04:52:21.939963+00:00",
+      "optional": false,
+      "available": true
+    },
+    {
+      "id": "threatfox_full",
+      "name": "abuse.ch ThreatFox full export",
+      "licence": "CC0",
+      "url": "https://threatfox-api.abuse.ch/v2/files/exports/<key>/full.json.zip",
+      "cadence": "1d",
+      "max_age": "3d",
+      "updated": "2026-10-21T04:52:21.939963+00:00",
       "optional": false,
       "available": true
     },
@@ -201,7 +218,7 @@
       "url": "https://www.spamhaus.org/drop/drop_v4.json",
       "cadence": "1d",
       "max_age": "7d",
-      "updated": "2026-10-10T05:35:03.140901+00:00",
+      "updated": "2026-12-25T13:52:24.642862+00:00",
       "optional": false,
       "available": true
     },
@@ -212,7 +229,7 @@
       "url": "https://www.spamhaus.org/drop/asndrop.json",
       "cadence": "1d",
       "max_age": "7d",
-      "updated": "2026-10-10T05:35:03.140901+00:00",
+      "updated": "2026-12-25T13:52:24.642862+00:00",
       "optional": false,
       "available": true
     },
@@ -223,7 +240,7 @@
       "url": "https://www.ransomlook.io/api/last/7",
       "cadence": "1d",
       "max_age": "3d",
-      "updated": "2026-10-10T05:35:03.140901+00:00",
+      "updated": "2026-12-25T13:52:24.642862+00:00",
       "optional": false,
       "available": true
     },
@@ -234,7 +251,7 @@
       "url": "https://www.submarinecablemap.com/api/v3/cable/cable-geo.json",
       "cadence": "7d",
       "max_age": "180d",
-      "updated": "2026-10-09T17:32:15.752441+00:00",
+      "updated": "2026-12-20T05:05:57.637391+00:00",
       "optional": false,
       "available": true
     },
@@ -245,7 +262,7 @@
       "url": "https://www.submarinecablemap.com/api/v3/landing-point/landing-point-geo.json",
       "cadence": "7d",
       "max_age": "180d",
-      "updated": "2026-10-09T17:32:20.936898+00:00",
+      "updated": "2026-12-20T05:05:57.637391+00:00",
       "optional": false,
       "available": true
     },
@@ -256,7 +273,7 @@
       "url": "https://download.db-ip.com/free/dbip-city-lite-{yyyy_mm}.csv.gz",
       "cadence": "30d",
       "max_age": "180d",
-      "updated": "2026-10-09T17:40:55.313979+00:00",
+      "updated": "2026-12-07T08:18:25.415553+00:00",
       "optional": false,
       "available": true
     },
@@ -267,7 +284,7 @@
       "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_1_states_provinces.geojson",
       "cadence": "180d",
       "max_age": "1825d",
-      "updated": "2026-10-10T05:35:03.140901+00:00",
+      "updated": "2026-11-07T07:08:43.938882+00:00",
       "optional": false,
       "available": true
     },
@@ -278,64 +295,72 @@
       "url": "https://onionoo.torproject.org/details",
       "cadence": "1d",
       "max_age": "3d",
-      "updated": "2026-10-10T05:35:03.140901+00:00",
+      "updated": "2026-12-26T13:09:43.011001+00:00",
       "optional": true,
       "available": true
     }
   ],
   "files": {
     "bad_ips.json": {
-      "sha256": "aa1c654b965ae03bce93299e86e867acf3320ce0e766e8a6b85f2dcab65068f6",
-      "bytes": 2053459
+      "sha256": "78d9aee2e4480d4d79762c002ad9c1b25a3497b08d68bb3d661dcd7022e59dcd",
+      "bytes": 2124288
     },
     "breaches.json": {
-      "sha256": "964c62b537437f6089c427b1e0555af02b33105d6ad35ca90bacc3c4cd9b5de1",
-      "bytes": 679598
+      "sha256": "8396dbed6ee72e43f9c5664f403f4a65ba819f67a6a81f3f09b943115b7a3c26",
+      "bytes": 697936
     },
     "cables.json": {
-      "sha256": "a8b2f2c9fbc51a2c4b848d22d2f0f501712fc4e06a004a6da66552c250ce5364",
-      "bytes": 387831
+      "sha256": "db0cb6a1cc89b6a765e624945a26aedf488a05247fc7ff217ee9b1c0d3821866",
+      "bytes": 388854
     },
     "countries.json": {
-      "sha256": "ccafbda986e61b0afc684bc64990cee3f2e413de739a721a0f9dd6af1604829c",
-      "bytes": 52401
+      "sha256": "89d84c092018f55252ab3086a8324a0d09cf99a4f3fe4e15fc29c1833e2eb976",
+      "bytes": 52455
     },
     "drop.npz": {
-      "sha256": "102ea0150113064f0bbad923f5edd719cdc32cace9559d9da3b52ac11d76ec87",
-      "bytes": 10405
+      "sha256": "e96d5d356bddeb39aea7dfe8d732ae3f63f238ac1b32dc12a8b80ef0bf1a40a4",
+      "bytes": 10911
     },
     "events.json": {
-      "sha256": "41f8a46db98c325fd0acbed85154b9a7f8f7c6e5f65b382688a12cdcfecf0ea8",
-      "bytes": 535604
+      "sha256": "fda822f73d6d20cb59b9c919cb09b9b8d001249d41ad5bff163e44edce370500",
+      "bytes": 550507
     },
     "flaws.json": {
-      "sha256": "52693261f23230e091d7cf5edaa470496aaa8d565bcadee0db6480d95932df12",
-      "bytes": 628006
+      "sha256": "3510fb0d683ad58fff9d869177d946998d0605ee7716860775ff2a8997121e5d",
+      "bytes": 725620
     },
     "heat.json": {
-      "sha256": "6c4fffd7be2d8a8643a510a18806bbf5ba571e6a197c822865ec5ed2de382f66",
-      "bytes": 258122
+      "sha256": "13c14e7f3bbd60bed4db0289a452337b0ecda29228a4a31b0c3e9bf6d9f88aa6",
+      "bytes": 256568
+    },
+    "netrisk.json": {
+      "sha256": "178c820a6c322350d5cea00615a492cc20b5e74daee26010a410cd827ed31818",
+      "bytes": 4410
+    },
+    "netrisk.npz": {
+      "sha256": "3493069ad742faea27901a7f05fba8b821258966a9faaef9262b9f6b8e8091f8",
+      "bytes": 385816
     },
     "network.npz": {
-      "sha256": "5fc46e8f27a11d6a74c849955cb2c2effeaf069be09e1610ae79998f43821fff",
-      "bytes": 2293713
+      "sha256": "1888ecca09e27c6ac157096567496b2076b52e40136e51bc6490ff793b13e5d8",
+      "bytes": 2320912
     },
     "network_names.json": {
-      "sha256": "24dfab95d8b2fb153c5d6090caf10346694cabbdc111a90bc4596c1c968cb6ae",
-      "bytes": 2703538
+      "sha256": "89b949b2eadbe15b01a8864a3ed906d927443a7a273950c63fe2e58815981fb0",
+      "bytes": 4112832
     },
     "states.json": {
-      "sha256": "d304c379c063143bbec1dd429ee8effdda6d2e54d6c95031ab46bd240cf27352",
-      "bytes": 2101656
+      "sha256": "6d524f459983eacb433296845a6822cebc33c5be22e4a07f15236822a5407f5b",
+      "bytes": 2101697
     },
     "threats.json": {
-      "sha256": "30dfa4a5b151da5a6a5e4eb3205754cff7114e8eee07ed3478dadd2d1feef36b",
-      "bytes": 6011
+      "sha256": "d626622cffa859e571fbfbdcc3c3dfca19b7cd0c3b9c0ab9889c4a9f031ed9a4",
+      "bytes": 5612
     },
     "tor_exits.json": {
-      "sha256": "f7f398651217c73bbfe25abd1831e8f03203e94f731238dba9c0c70f3d32d2a0",
-      "bytes": 20207
+      "sha256": "e0d0cd994c2d9d66a4c47648c4b26bf0d5b0a77b829203bf564b3c5b84b84a92",
+      "bytes": 22917
     }
   },
-  "content_hash": "3797604a3c2c6d85583dfe03e836a432cfbcf8cd0ce007bf433f292c36a438cb"
+  "content_hash": "83f4d99a1aaf1fa35cfba557013525eebc54694883ddf60e80d5f09e9114b881"
 }
